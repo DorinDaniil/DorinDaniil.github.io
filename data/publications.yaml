@@ -1,0 +1,74 @@
+groups:
+  - name: Journal and conference papers
+    items:
+      - year: 2025
+        title: "Decoding visual information from neural signals: image reconstruction based on joint functional magnetic resonance imaging and electroencephalography analysis"
+        authors: "**D. Dorin**, N. Kiselev, A. Grabovoy"
+        venue: Informatics and its Applications
+        quartile: Q3
+        doi: 10.14357/19922264260203
+        page: /research/fmri-eeg-decoding/
+      - year: 2025
+        title: Enhancing fMRI Data Decoding with Spatiotemporal Characteristics in Limited Dataset
+        authors: "**D. Dorin**, A. Grabovoy, V. Strijov"
+        venue: Doklady Mathematics
+        quartile: Q2
+        doi: 10.1134/S1064562425700383
+        code: https://github.com/DorinDaniil/Spatial-and-Temporal-Characteristics
+        page: /research/spatiotemporal-fmri/
+      - year: 2025
+        title: Pairwise Image Matching for Plagiarism Detection
+        authors: "**D. Dorin**, K. Varlamova, A. Grabovoy"
+        venue: Doklady Mathematics
+        quartile: Q2
+        doi: 10.1134/S1064562425700486
+        code: https://github.com/DorinDaniil/Pairwise-Image-Matching
+        page: /research/pairwise-image-matching/
+      - year: 2025
+        title: "Beyond Familiar Domains: Investigating the Generalization Power of Machine-Generated Image Detectors"
+        authors: "K. Varlamova, **D. Dorin**, A. Grabovoy"
+        venue: Doklady Mathematics
+        quartile: Q2
+        doi: 10.1134/S1064562425700516
+      - year: 2025
+        title: Decentralized Optimization with Coupled Constraints
+        authors: "D. Yarmoshik, A. Rogozin, N. Kiselev, **D. Dorin** et al."
+        venue: ICLR 2025
+        quartile: A*
+        url: https://openreview.net/forum?id=AJM52ygi6Y
+        page: /research/coupled-constraints/
+      - year: 2024
+        title: "Forecasting fMRI Images From Video Sequences: Linear Model Analysis"
+        authors: "**D. Dorin**, N. Kiselev, A. Grabovoy, V. Strijov"
+        venue: Health Information Science and Systems
+        quartile: Q1
+        doi: 10.1007/s13755-024-00315-5
+        code: https://github.com/DorinDaniil/Forecasting-fMRI-Images
+        page: /research/forecasting-fmri/
+  - name: Under review
+    items:
+      - year: 2026
+        title: "From Similarity to Evidence: Image Copy Detection by Predicting Transformation Sequences"
+        authors: "**D. Dorin**, K. Varlamova, A. Grabovoy"
+        code: https://github.com/DorinDaniil/Image-Transform-Predict
+        page: /research/evidential-image-matching/
+  - name: Conference theses
+    items:
+      - year: 2026
+        title: Decoding visual information from brain signals based on spatiotemporal characteristics
+        authors: "**D. Dorin**, A. Grabovoy"
+        venue: 68th MIPT All-Russian Scientific Conference
+      - year: 2025
+        title: Decoding visual stimuli from multimodal brain signals
+        authors: "**D. Dorin**, N. Kiselev, A. Grabovoy"
+        venue: 22nd All-Russian Conference with International Participation "Mathematical Methods of Pattern Recognition" (MMPR-2025), Murom
+        doi: 10.29003/m4729.978-5-317-07438-8
+        url: https://mmro.ru/en/
+      - year: 2025
+        title: Enhancing fMRI decoding under limited sampling conditions
+        authors: "**D. Dorin**, A. Grabovoy"
+        venue: 67th MIPT All-Russian Scientific Conference
+      - year: 2024
+        title: Spatial and temporal methods of time series analysis
+        authors: "**D. Dorin**, N. Kiselev, A. Grabovoy"
+        venue: 66th MIPT All-Russian Scientific Conference

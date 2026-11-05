@@ -1,0 +1,67 @@
+baseURL: https://dorindaniil.github.io/
+locale: en-US
+title: Daniil Dorin
+enableRobotsTXT: true
+disableKinds: [taxonomy, term, rss]
+
+params:
+  description: Daniil Dorin — AI researcher in computer vision (VLMs, image retrieval and matching, HTR/OCR) and brain-signal decoding (fMRI–EEG).
+  author:
+    name: Daniil Dorin
+    role: Senior Researcher-Developer at Antiplagiat · PhD student at MIPT
+    location: Moscow, Russia
+    email: dorin.dd@phystech.edu
+    avatar: /avatar.jpg
+  cv:
+    - name: Short CV
+      note: 1 page
+      file: /cv/Dorin_CV.pdf
+    - name: Full CV
+      note: 4 pages, publications, talks, awards
+      file: /cv/Dorin_CV_full.pdf
+  social:
+    - name: GitHub
+      url: https://github.com/DorinDaniil
+      icon: github
+    - name: Google Scholar
+      url: https://scholar.google.com/citations?user=LbVyeRgAAAAJ
+      icon: scholar
+    - name: ORCID
+      url: https://orcid.org/0009-0004-5956-1651
+      icon: orcid
+    - name: Telegram
+      url: https://t.me/danulkin
+      icon: telegram
+    - name: Email
+      url: mailto:dorin.dd@phystech.edu
+      icon: mail
+
+menus:
+  main:
+    - name: Research
+      pageRef: /research
+      weight: 10
+    - name: Projects
+      pageRef: /projects
+      weight: 20
+    - name: Publications
+      pageRef: /publications
+      weight: 30
+
+markup:
+  goldmark:
+    renderer:
+      unsafe: true
+    extensions:
+      passthrough:
+        enable: true
+        delimiters:
+          inline: [['$', '$'], ['\(', '\)']]
+          block: [['$$', '$$'], ['\[', '\]']]
+  highlight:
+    noClasses: false
+
+imaging:
+  resampleFilter: Lanczos
+  jpeg:
+    quality: 85
