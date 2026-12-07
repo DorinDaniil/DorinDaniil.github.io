@@ -16,11 +16,14 @@ links:
     url: https://github.com/DorinDaniil/Image-Transform-Predict
     icon: code
 bibtex: |
-  @article{dorin2026similarity,
-    title   = {From Similarity to Evidence: Image Copy Detection by Predicting Transformation Sequences},
-    author  = {Dorin, Daniil and Varlamova, Kseniia and Grabovoy, Andrey},
-    journal = {arXiv preprint arXiv:2612.01604},
-    year    = {2026}
+  @misc{dorin2026similarity,
+    title         = {From Similarity to Evidence: Image Copy Detection by Predicting Transformation Sequences},
+    author        = {Daniil Dorin and Kseniia Varlamova and Andrey Grabovoy},
+    year          = {2026},
+    eprint        = {2612.01604},
+    archivePrefix = {arXiv},
+    primaryClass  = {cs.CV},
+    url           = {https://arxiv.org/abs/2612.01604}
   }
 ---
 

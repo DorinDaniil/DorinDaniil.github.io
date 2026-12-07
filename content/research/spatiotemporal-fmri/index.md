@@ -23,11 +23,15 @@ links:
     icon: video
 bibtex: |
   @article{dorin2025enhancing,
-    title     = {Enhancing fMRI data decoding with spatiotemporal characteristics in limited dataset},
-    author    = {Dorin, Daniil Dmitrievich and Grabovoy, Andrey Valerievich and Strijov, Vadim},
+    title     = {Enhancing fMRI Data Decoding with Spatiotemporal Characteristics in Limited Dataset},
+    author    = {Dorin, D. and Grabovoy, A. and Strijov, V.},
     journal   = {Doklady Mathematics},
+    volume    = {112},
+    number    = {2},
+    pages     = {465--480},
     year      = {2025},
-    publisher = {Springer}
+    publisher = {Pleiades Publishing},
+    doi       = {10.1134/S1064562425700383}
   }
 ---
 

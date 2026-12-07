@@ -23,14 +23,15 @@ links:
     icon: video
 bibtex: |
   @article{dorin2024forecasting,
-    author  = {Dorin, Daniil and Kiselev, Nikita and Grabovoy, Andrey and Strijov, Vadim},
-    title   = {Forecasting fMRI images from video sequences: linear model analysis},
-    journal = {Health Information Science and Systems},
-    volume  = {12},
-    number  = {1},
-    pages   = {55},
-    year    = {2024},
-    doi     = {10.1007/s13755-024-00315-5}
+    title     = {Forecasting fMRI images from video sequences: linear model analysis},
+    author    = {Dorin, Daniil and Kiselev, Nikita and Grabovoy, Andrey and Strijov, Vadim},
+    journal   = {Health Information Science and Systems},
+    volume    = {12},
+    number    = {1},
+    pages     = {55},
+    year      = {2024},
+    publisher = {Springer},
+    doi       = {10.1007/s13755-024-00315-5}
   }
 ---
 

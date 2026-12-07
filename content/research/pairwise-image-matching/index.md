@@ -17,14 +17,15 @@ links:
     icon: code
 bibtex: |
   @article{dorin2025pairwise,
-    title     = {Pairwise image matching for plagiarism detection},
-    author    = {Dorin, Daniil Dmitrievich and Varlamova, K. D. and Grabovoy, Andrey Valerievich},
+    title     = {Pairwise Image Matching for Plagiarism Detection},
+    author    = {Dorin, D. D. and Varlamova, K. D. and Grabovoy, A. V.},
     journal   = {Doklady Mathematics},
     volume    = {112},
     number    = {2},
     pages     = {370--381},
     year      = {2025},
-    publisher = {Springer}
+    publisher = {Pleiades Publishing},
+    doi       = {10.1134/S1064562425700486}
   }
 ---
 

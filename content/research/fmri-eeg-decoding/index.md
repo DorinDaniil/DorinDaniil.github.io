@@ -13,13 +13,14 @@ links:
     url: https://doi.org/10.14357/19922264260203
     icon: paper
 bibtex: |
-  @article{dorin2025decoding,
+  @article{dorin2026decoding,
     title   = {Decoding visual information from neural signals: image reconstruction based on joint functional magnetic resonance imaging and electroencephalography analysis},
-    author  = {Dorin, Daniil D. and Kiselev, Nikita and Grabovoy, Andrey V.},
-    journal = {Informatika i ee Primeneniya},
+    author  = {Dorin, D. D. and Kiselev, N. and Grabovoy, A. V.},
+    journal = {Informatika i Ee Primeneniya [Informatics and its Applications]},
     volume  = {20},
     number  = {2},
     pages   = {35--49},
+    year    = {2026},
     doi     = {10.14357/19922264260203}
   }
 ---

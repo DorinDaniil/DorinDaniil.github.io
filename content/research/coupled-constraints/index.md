@@ -19,8 +19,8 @@ links:
 bibtex: |
   @inproceedings{yarmoshik2025decentralized,
     title     = {Decentralized Optimization with Coupled Constraints},
-    author    = {Yarmoshik, Demyan and Rogozin, Alexander and Kiselev, Nikita and Dorin, Daniil and Gasnikov, Alexander and Kovalev, Dmitry},
-    booktitle = {The Thirteenth International Conference on Learning Representations (ICLR)},
+    author    = {Demyan Yarmoshik and Alexander Rogozin and Nikita Kiselev and Daniil Dorin and Alexander Gasnikov and Dmitry Kovalev},
+    booktitle = {The Thirteenth International Conference on Learning Representations},
     year      = {2025},
     url       = {https://openreview.net/forum?id=AJM52ygi6Y}
   }
