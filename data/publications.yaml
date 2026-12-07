@@ -1,4 +1,17 @@
 groups:
+  - name: Under review
+    items:
+      - year: 2026
+        title: "From Similarity to Evidence: Image Copy Detection by Predicting Transformation Sequences"
+        authors: "**D. Dorin**, K. Varlamova, A. Grabovoy"
+        arxiv: "2612.01604"
+        code: https://github.com/DorinDaniil/Image-Transform-Predict
+        page: /research/evidential-image-matching/
+      - year: 2026
+        title: Explicit Bounds for Tangent-Space Covariance Features of Multivariate Time Series
+        authors: "**D. Dorin**"
+        code: https://github.com/DorinDaniil/Tangent-Space-Features
+        page: /research/tangent-space-features/
   - name: Journal and conference papers
     items:
       - year: 2025
@@ -45,13 +58,6 @@ groups:
         doi: 10.1007/s13755-024-00315-5
         code: https://github.com/DorinDaniil/Forecasting-fMRI-Images
         page: /research/forecasting-fmri/
-  - name: Under review
-    items:
-      - year: 2026
-        title: "From Similarity to Evidence: Image Copy Detection by Predicting Transformation Sequences"
-        authors: "**D. Dorin**, K. Varlamova, A. Grabovoy"
-        code: https://github.com/DorinDaniil/Image-Transform-Predict
-        page: /research/evidential-image-matching/
   - name: Conference theses
     items:
       - year: 2026
