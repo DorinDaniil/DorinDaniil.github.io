@@ -9,12 +9,13 @@
     <li>
       <span class="year">{{ .year }}</span>
       <div>
-        <div class="t">{{ if .page }}<a href="{{ .page | relURL }}">{{ .title }}</a>{{ else if .url }}<a href="{{ .url }}" target="_blank" rel="noopener">{{ .title }}</a>{{ else }}{{ .title }}{{ end }}</div>
+        <div class="t">{{ if .page }}<a href="{{ .page | relURL }}">{{ .title }}</a>{{ else }}{{ .title }}{{ end }}</div>
         <div class="v">{{ .authors | markdownify }}{{ with .venue }} · <i>{{ . }}</i>{{ end }}{{ with .note }} · {{ . }}{{ end }}{{ with .quartile }} <span class="pill">{{ . }}</span>{{ end }}</div>
         <div class="v links-inline">
           {{ with .doi }}<a href="https://doi.org/{{ . }}" target="_blank" rel="noopener">DOI</a>{{ end }}
           {{ with .arxiv }}<a href="https://arxiv.org/abs/{{ . }}" target="_blank" rel="noopener">arXiv</a>{{ end }}
-          {{ with .url }}{{ if not $.Params.hideUrl }}<a href="{{ . }}" target="_blank" rel="noopener">link</a>{{ end }}{{ end }}
+          {{ with .openreview }}<a href="{{ . }}" target="_blank" rel="noopener">OpenReview</a>{{ end }}
+          {{ with .proceedings }}<a href="{{ . }}" target="_blank" rel="noopener">proceedings</a>{{ end }}
           {{ with .code }}<a href="{{ . }}" target="_blank" rel="noopener">code</a>{{ end }}
           {{ with .page }}<a href="{{ . | relURL }}">summary</a>{{ end }}
         </div>

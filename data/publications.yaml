@@ -48,7 +48,7 @@ groups:
         authors: "D. Yarmoshik, A. Rogozin, N. Kiselev, **D. Dorin** et al."
         venue: ICLR 2025
         quartile: A*
-        url: https://openreview.net/forum?id=AJM52ygi6Y
+        openreview: https://openreview.net/forum?id=AJM52ygi6Y
         page: /research/coupled-constraints/
       - year: 2024
         title: "Forecasting fMRI Images From Video Sequences: Linear Model Analysis"
@@ -58,27 +58,27 @@ groups:
         doi: 10.1007/s13755-024-00315-5
         code: https://github.com/DorinDaniil/Forecasting-fMRI-Images
         page: /research/forecasting-fmri/
-  - name: Conference talks and theses
+  - name: Conference theses
     items:
       - year: 2026
         title: Spatiotemporal characteristics in the problem of decoding multimodal multivariate time series
-        authors: "**D. Dorin**"
-        venue: '16th International Conference "Intelligent Data Processing: Theory and Applications" (IDP-2026), Vitebsk'
-        url: https://mmro.ru/en/2026/03/20/idp-2026-announcement-en/
+        authors: "**D. Dorin**, A. Grabovoy"
+        venue: '16th International Conference "Intelligent Data Processing: Theory and Applications" (IDP-2026), Vitebsk, 28 September – 1 October 2026'
       - year: 2026
         title: Decoding visual information from brain signals based on spatiotemporal characteristics
         authors: "**D. Dorin**, A. Grabovoy"
-        venue: 68th MIPT All-Russian Scientific Conference
+        venue: 68th MIPT All-Russian Scientific Conference, Dolgoprudny, 30 March – 4 April 2026, pp. 273–274
       - year: 2025
         title: Decoding visual stimuli from multimodal brain signals
         authors: "**D. Dorin**, N. Kiselev, A. Grabovoy"
-        venue: 22nd All-Russian Conference with International Participation "Mathematical Methods for Pattern Recognition" (MMPR-2025), Murom, pp. 124–126
+        venue: '22nd All-Russian Conference with International Participation "Mathematical Methods for Pattern Recognition" (MMPR-2025), Murom, 22–26 September 2025, pp. 124–126'
         doi: 10.29003/m4729.978-5-317-07438-8
+        proceedings: https://mmro.ru/wp-content/uploads/2025/09/mmro-2025.pdf
       - year: 2025
         title: Enhancing fMRI decoding under limited sampling conditions
         authors: "**D. Dorin**, A. Grabovoy"
-        venue: Proceedings of the 67th MIPT All-Russian Scientific Conference
+        venue: 67th MIPT All-Russian Scientific Conference, Dolgoprudny, 31 March – 5 April 2025, pp. 112–113
       - year: 2024
         title: Spatial and temporal methods of time series analysis
         authors: "**D. Dorin**, N. Kiselev, A. Grabovoy"
-        venue: Proceedings of the 66th MIPT All-Russian Scientific Conference, pp. 127–128
+        venue: 66th MIPT All-Russian Scientific Conference, Dolgoprudny, 1–6 April 2024, pp. 127–128
