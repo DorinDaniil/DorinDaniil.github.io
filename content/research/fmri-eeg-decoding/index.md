@@ -1,7 +1,7 @@
 ---
 title: "Decoding Visual Information from Neural Signals: Image Reconstruction Based on Joint fMRI and EEG Analysis"
 weight: 10
-year: 2025
+year: 2026
 venue: Informatics and its Applications
 authors: "**Daniil Dorin**, Nikita Kiselev, Andrey Grabovoy"
 cover: scheme.png

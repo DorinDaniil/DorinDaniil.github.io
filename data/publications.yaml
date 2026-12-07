@@ -14,7 +14,7 @@ groups:
         page: /research/tangent-space-features/
   - name: Journal and conference papers
     items:
-      - year: 2025
+      - year: 2026
         title: "Decoding visual information from neural signals: image reconstruction based on joint functional magnetic resonance imaging and electroencephalography analysis"
         authors: "**D. Dorin**, N. Kiselev, A. Grabovoy"
         venue: Informatics and its Applications
@@ -58,8 +58,13 @@ groups:
         doi: 10.1007/s13755-024-00315-5
         code: https://github.com/DorinDaniil/Forecasting-fMRI-Images
         page: /research/forecasting-fmri/
-  - name: Conference theses
+  - name: Conference talks and theses
     items:
+      - year: 2026
+        title: Spatiotemporal characteristics in the problem of decoding multimodal multivariate time series
+        authors: "**D. Dorin**"
+        venue: '16th International Conference "Intelligent Data Processing: Theory and Applications" (IDP-2026), Vitebsk'
+        url: https://mmro.ru/en/2026/03/20/idp-2026-announcement-en/
       - year: 2026
         title: Decoding visual information from brain signals based on spatiotemporal characteristics
         authors: "**D. Dorin**, A. Grabovoy"
@@ -67,14 +72,13 @@ groups:
       - year: 2025
         title: Decoding visual stimuli from multimodal brain signals
         authors: "**D. Dorin**, N. Kiselev, A. Grabovoy"
-        venue: 22nd All-Russian Conference with International Participation "Mathematical Methods of Pattern Recognition" (MMPR-2025), Murom
+        venue: 22nd All-Russian Conference with International Participation "Mathematical Methods for Pattern Recognition" (MMPR-2025), Murom, pp. 124–126
         doi: 10.29003/m4729.978-5-317-07438-8
-        url: https://mmro.ru/en/
       - year: 2025
         title: Enhancing fMRI decoding under limited sampling conditions
         authors: "**D. Dorin**, A. Grabovoy"
-        venue: 67th MIPT All-Russian Scientific Conference
+        venue: Proceedings of the 67th MIPT All-Russian Scientific Conference
       - year: 2024
         title: Spatial and temporal methods of time series analysis
         authors: "**D. Dorin**, N. Kiselev, A. Grabovoy"
-        venue: 66th MIPT All-Russian Scientific Conference
+        venue: Proceedings of the 66th MIPT All-Russian Scientific Conference, pp. 127–128
