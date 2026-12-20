@@ -2,6 +2,10 @@ groups:
   - name: Under review
     items:
       - year: 2026
+        title: Efficient Recognition of Handwritten Text Lines in Russian and English under Limited Computational Resources
+        authors: "**D. Dorin**, K. Varlamova, K. Semkin"
+        page: /research/handwritten-line-recognition/
+      - year: 2026
         title: "From Similarity to Evidence: Image Copy Detection by Predicting Transformation Sequences"
         authors: "**D. Dorin**, K. Varlamova, A. Grabovoy"
         arxiv: "2612.01604"
