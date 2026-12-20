@@ -29,6 +29,15 @@ params:
     - name: ORCID
       url: https://orcid.org/0009-0004-5956-1651
       icon: orcid
+    - name: Scopus
+      url: https://www.scopus.com/authid/detail.uri?authorId=59333111600
+      icon: scopus
+    - name: eLibrary
+      url: https://www.elibrary.ru/author_items.asp?authorid=1305582
+      icon: elibrary
+    - name: OpenReview
+      url: https://openreview.net/profile?id=~Daniil_Dorin1
+      icon: openreview
     - name: Telegram
       url: https://t.me/danulkin
       icon: telegram
