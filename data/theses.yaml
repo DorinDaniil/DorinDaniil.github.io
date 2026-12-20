@@ -1,16 +1,36 @@
-- title: PhD thesis
-  degree: PhD in Artificial Intelligence and Machine Learning
+- title: Spatiotemporal methods for decoding high-dimensional signals under limited sample size
+  degree: PhD thesis, specialty 1.2.1 Artificial Intelligence and Machine Learning
   org: MIPT
-  year: 2026 –
-  note: in progress
-  url: https://github.com/DorinDaniil/PhD-Thesis
+  year: 2027
+  note: defense planned for 2027
+  links:
+    - name: dissertation
+      url: https://github.com/DorinDaniil/PhD-Thesis/blob/main/pdf/dissertation.pdf
+    - name: synopsis
+      url: https://github.com/DorinDaniil/PhD-Thesis/blob/main/pdf/synopsis.pdf
+    - name: slides
+      url: https://github.com/DorinDaniil/PhD-Thesis/blob/main/slides/main.pdf
+    - name: repository
+      url: https://github.com/DorinDaniil/PhD-Thesis
 - title: Decoding visual information from brain signals based on spatiotemporal characteristics
   degree: Master's thesis, Computer Science
   org: MIPT
   year: 2026
-  url: https://github.com/intsystems/Dorin-MS-Thesis
+  links:
+    - name: thesis
+      url: https://github.com/intsystems/Dorin-MS-Thesis/blob/master/paper/Dorin_MS_Thesis.pdf
+    - name: slides
+      url: https://github.com/intsystems/Dorin-MS-Thesis/blob/master/slides/Slides_Dorin_MS_Thesis.pdf
+    - name: repository
+      url: https://github.com/intsystems/Dorin-MS-Thesis
 - title: Spatial-temporal characteristics in the time series decoding
   degree: Bachelor's thesis, Applied Mathematics and Physics
   org: MIPT
   year: 2024
-  url: https://github.com/intsystems/Dorin-BS-Thesis
+  links:
+    - name: thesis
+      url: https://github.com/intsystems/Dorin-BS-Thesis/blob/master/paper/main.pdf
+    - name: slides
+      url: https://github.com/intsystems/Dorin-BS-Thesis/blob/master/slides/slides.pdf
+    - name: repository
+      url: https://github.com/intsystems/Dorin-BS-Thesis

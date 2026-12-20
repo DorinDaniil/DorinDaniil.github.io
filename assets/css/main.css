@@ -173,3 +173,5 @@ ul.plain li:last-child{border-bottom:none}
 :root[data-theme="dark"] body{background:radial-gradient(900px 500px at 15% -10%,#1a2a5a 0%,transparent 60%),var(--bg)}
 .pubs .t a{color:var(--text)}
 .pubs .t a:hover{color:var(--accent)}
+
+ul.plain .links-inline{font-size:17px;margin-top:2px}

@@ -66,8 +66,9 @@
   <ul class="plain">
     {{ range hugo.Data.theses }}
     <li>
-      <div class="row"><b><a href="{{ .url }}" target="_blank" rel="noopener">{{ .title }}</a></b><span class="muted">{{ .year }}</span></div>
+      <div class="row"><b>{{ .title }}</b><span class="muted">{{ .year }}</span></div>
       <div class="muted">{{ .degree }}, {{ .org }}{{ with .note }} &middot; {{ . }}{{ end }}</div>
+      {{ with .links }}<div class="links-inline">{{ range . }}<a href="{{ .url }}" target="_blank" rel="noopener">{{ .name }}</a>{{ end }}</div>{{ end }}
     </li>
     {{ end }}
   </ul>
